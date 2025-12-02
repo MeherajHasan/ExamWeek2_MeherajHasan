@@ -15,7 +15,16 @@ namespace ExamWeek2_MeherajHasan.Controllers
 
         public IActionResult Index()
         {
-            return View();
+            var books = new List<Book>
+            {
+                new Book { Id = 1, Title = "The Alchemist", Author = "Paulo Coelho" },
+                new Book { Id = 2, Title = "1984", Author = "George Orwell" },
+                new Book { Id = 3, Title = "To Kill a Mockingbird", Author = "Harper Lee" },
+                new Book { Id = 4, Title = "Pride and Prejudice", Author = "Jane Austen" },
+                new Book { Id = 5, Title = "The Great Gatsby", Author = "F. Scott Fitzgerald" }
+            };
+
+            return View(books);
         }
 
         public IActionResult Privacy()
